@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Client-First Auditor — Designer Extension</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div>
+        <strong>Client-First Auditor</strong><br/>
+        <span class="small">Mini-MVP for Webflow Designer</span>
+      </div>
+      <div class="controls">
+        <span id="score" class="score">Score: –</span>
+        <button id="scan" class="primary">Scan</button>
+      </div>
+    </div>
+
+    <div id="summary" class="row small"></div>
+    <div id="list" class="list"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
